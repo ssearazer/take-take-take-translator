@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "TTT Cyrillic";
+  src: url("fonts/Manrope.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0400-052F;
+}
+
+:root {
+  --font-sans: "TTT Cyrillic", "GT Planar", sans-serif !important;
+}
+
+body, .font-sans, button, input, select, textarea {
+  font-family: var(--font-sans) !important;
+}

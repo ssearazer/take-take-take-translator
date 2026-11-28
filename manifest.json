@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "author": "riffeds",
+  "name": "Take Take Take по-русски",
+  "version": "1.0.6",
+  "description": "Автоматический локальный перевод шахматной ленты, интерфейса и разбора партий.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "take-take-take-ru@local.invalid",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {"required": ["none"]}
+    }
+  },
+  "content_security_policy": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'",
+  "background": {"scripts": ["background.js"]},
+  "web_accessible_resources": ["fonts/Manrope.ttf"],
+  "content_scripts": [{
+    "matches": ["https://*.taketaketake.com/*"],
+    "css": ["interface.css"],
+    "js": ["terms.js", "content.js"],
+    "all_frames": true,
+    "run_at": "document_idle"
+  }]
+}

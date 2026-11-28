@@ -1,0 +1,9 @@
+Bergamot Translator v0.4.5
+https://github.com/browsermt/bergamot-translator/releases/tag/v0.4.5
+License: LICENSE-engine
+
+Mozilla Firefox Translations English to Russian model
+Registry: https://github.com/mozilla/firefox-translations/blob/main/extension/model/modelRegistry.js
+Files: https://storage.googleapis.com/bergamot-models-sandbox/0.3.4/enru/
+Model repository: https://github.com/mozilla/firefox-translations-models
+License: LICENSE-model
